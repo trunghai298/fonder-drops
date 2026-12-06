@@ -52,5 +52,50 @@
       ],
       "recipe": "Base: Slate 100\nDynamic Range: 100\nHighlight: +2\nShadow: +3\nColor: -4\nColor Chrome: Off\nColor Chrome Blue: Off\nWB: 4800K R-2 B+3\nClarity: +3\nSharpness: +1\nGrain: Off / Small\nHalation: 10\nVignette: 35\nCharacter: Overcast\nDrift: 0\nBleed: 5\nCompress: 10"
     }
-  ]
+  ],
+  "picks": {
+    "updated": "2026-12-06",
+    "items": [
+      {
+        "id": "flamingo",
+        "added": "2026-12-06",
+        "note": {
+          "en": "Pink sky, neon signs, the sun going down.",
+          "vi": "Trời hồng, đèn neon, lúc hoàng hôn."
+        }
+      },
+      {
+        "id": "linen",
+        "added": "2026-12-06",
+        "note": {
+          "en": "Soft daylight, for faces.",
+          "vi": "Nắng dịu, hợp chụp chân dung."
+        }
+      },
+      {
+        "id": "fogline",
+        "added": "2026-12-06",
+        "note": {
+          "en": "For grey, foggy days in the city.",
+          "vi": "Cho những ngày phố xám, sương mù."
+        }
+      },
+      {
+        "id": "pocketstreet",
+        "added": "2026-12-06",
+        "note": {
+          "en": "Crisp streets, a little cool.",
+          "vi": "Phố sắc nét, hơi lạnh."
+        }
+      },
+      {
+        "id": "snapshot",
+        "added": "2026-12-06",
+        "note": {
+          "en": "A bright day, printed at the corner shop.",
+          "vi": "Một ngày nắng, in ở tiệm ảnh đầu ngõ."
+        }
+      }
+    ]
+  }
 }
