@@ -1,8 +1,54 @@
 {
   "format": 1,
-  "published": "2026-12-11",
+  "published": "2026-12-14",
   "note": "Unknown keys like this one are ignored by every build; they cost a record nothing.",
   "recipes": [
+    {
+      "id": "fondergreen",
+      "name": "Fonder Green 200",
+      "version": 1,
+      "released": "2026-12-14",
+      "film": "cream-neg",
+      "free": true,
+      "description": "Cream Neg made crisp and a little cool, the look of an everyday snapshot. Greens come up bright and fresh, yellows lean toward gold, the deepest shadows turn faintly teal and whites stay clean, under a fine grain with corners that darken only slightly.",
+      "guidance": "Daylight with something green or yellow in it: a tree-lined street, a park, a market, a painted wall, friends out for the day. Under a warm lamp it reads cool, so reach for Fonder Gold 200 indoors.",
+      "localized": {
+        "vi": {
+          "description": "Cream Neg chỉnh cho trong trẻo và hơi mát, như một tấm ảnh chụp thường ngày. Màu xanh lá tươi và sáng lên, màu vàng ngả sang vàng óng, vùng tối sâu nhất hơi ngả xanh mòng két, vùng trắng vẫn sạch, cùng lớp hạt mịn và bốn góc chỉ tối đi một chút.",
+          "guidance": "Ánh sáng ban ngày có chút xanh lá hay vàng: con phố nhiều cây, công viên, khu chợ, một bức tường sơn màu, bạn bè đi chơi. Dưới ánh đèn vàng ảnh sẽ hơi lạnh, nên khi ở trong nhà hãy chọn Fonder Gold 200."
+        }
+      },
+      "environment": [
+        "foliage",
+        "street",
+        "portrait"
+      ],
+      "recipe": "Base: Sunday Portrait 400\nDynamic Range: 100\nExposure: +2/3\nHighlight: 0\nShadow: +1\nColor: -1\nColor Chrome: Off\nColor Chrome Blue: Off\nWB: Auto 5100K R-2 B-1\nClarity: -1\nSharpness: 0\nGrain: 25 / Small\nHalation: 0\nVignette: 20\nCharacter: Cream Neg\nDrift: 0\nBleed: 5\nCompress: 5\nHSL Red: Hue +24 / Saturation +24 / Luminance 0\nHSL Orange: Hue 0 / Saturation 0 / Luminance -4\nHSL Yellow: Hue -28 / Saturation -8 / Luminance 0\nHSL Green: Hue 0 / Saturation 0 / Luminance +8\nHSL Aqua: Hue +24 / Saturation -24 / Luminance -8\nHSL Blue: Hue -8 / Saturation 0 / Luminance +8\nCurve Red: 0,4 / 26,4 / 56,37 / 97,107 / 140,158 / 184,189 / 224,230 / 255,244\nCurve Green: 0,7 / 26,18 / 56,47 / 97,93 / 140,139 / 184,172 / 224,207 / 255,244\nCurve Blue: 0,10 / 26,23 / 56,51 / 97,87 / 140,136 / 184,168 / 224,210 / 255,244",
+      "sampleID": "fondergreen-01"
+    },
+    {
+      "id": "fondergold",
+      "name": "Fonder Gold 200",
+      "version": 1,
+      "released": "2026-12-14",
+      "film": "cream-neg",
+      "free": true,
+      "description": "Cream Neg made soft and warm. Whites turn creamy, greens go quiet and a little olive, reds lean toward coral and the corners fall away a little more, so a room, a table or a face settles into one gentle warm tone under a fine grain.",
+      "guidance": "Warm, everyday light: a café, a lamp-lit room, late afternoon sun, friends around a table. In cold blue shade it can look muddy, so find the sun or a lamp.",
+      "localized": {
+        "vi": {
+          "description": "Cream Neg chỉnh cho mềm và ấm. Vùng trắng ngả kem, màu xanh lá dịu lại và hơi ngả ô liu, màu đỏ ngả sang san hô, bốn góc tối hơn một chút, để căn phòng, bàn ăn hay khuôn mặt hoà vào một tông ấm dịu dưới lớp hạt mịn.",
+          "guidance": "Ánh sáng ấm thường ngày: quán cà phê, căn phòng dưới ánh đèn, nắng cuối chiều, bạn bè quanh bàn. Trong bóng râm lạnh ngả xanh ảnh dễ bị đục, nên tìm chỗ có nắng hoặc ánh đèn."
+        }
+      },
+      "environment": [
+        "indoor-tungsten",
+        "portrait",
+        "golden-hour"
+      ],
+      "recipe": "Base: Sunday Portrait 400\nDynamic Range: 100\nExposure: +2/3\nHighlight: -1\nShadow: +1.5\nColor: -2\nColor Chrome: Off\nColor Chrome Blue: Off\nWB: Auto 5700K R-1 B-1\nClarity: -1\nSharpness: 0\nGrain: 25 / Small\nHalation: 0\nVignette: 30\nCharacter: Cream Neg\nDrift: 0\nBleed: 5\nCompress: 5\nHSL Red: Hue +48 / Saturation +24 / Luminance +8\nHSL Orange: Hue 0 / Saturation 0 / Luminance -8\nHSL Yellow: Hue -32 / Saturation +12 / Luminance 0\nHSL Green: Hue 0 / Saturation -32 / Luminance -8\nHSL Aqua: Hue 0 / Saturation 0 / Luminance -16\nHSL Blue: Hue 0 / Saturation -8 / Luminance 0\nCurve Red: 0,9 / 26,16 / 56,56 / 97,120 / 140,167 / 184,192 / 224,224 / 255,237\nCurve Green: 0,7 / 26,15 / 56,53 / 97,106 / 140,149 / 184,183 / 224,221 / 255,231\nCurve Blue: 0,11 / 26,23 / 56,55 / 97,90 / 140,134 / 184,182 / 224,223 / 255,232",
+      "sampleID": "fondergold-01"
+    },
     {
       "id": "xmas-26",
       "name": "Xmas 26",
