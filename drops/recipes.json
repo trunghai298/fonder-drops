@@ -1,8 +1,28 @@
 {
   "format": 1,
-  "published": "2026-12-14",
+  "published": "2026-12-17",
   "note": "Unknown keys like this one are ignored by every build; they cost a record nothing.",
   "recipes": [
+    {
+      "id": "acid-clear",
+      "name": "Acid Clear 400",
+      "version": 1,
+      "released": "2026-12-17",
+      "film": "acid-cross",
+      "description": "Acid Dusk 400 without the glow. The same pushed dusk colour: a sky sliding from blue into violet and pink, lamps going orange, the dark closing almost to black with a cold blue in it, and the same coloured grain. Halation and the light trail are off, so bright lights and strong highlights stay clean instead of washing out.",
+      "guidance": "Dusk and night with strong lights in the frame: neon signs, shop windows, a bright sunset sky. When you want lights to glow and trail, pick Acid Dusk 400.",
+      "localized": {
+        "vi": {
+          "description": "Acid Dusk 400 bỏ đi quầng sáng và vệt sáng. Màu vẫn được đẩy y như vậy: bầu trời chuyển từ xanh sang tím và hồng, đèn ngả cam, vùng tối gần như đen hẳn và pha chút xanh lạnh, cùng lớp hạt phim có màu. Nhưng đèn mạnh và vùng sáng gắt vẫn sạch, không bị loang trắng.",
+          "guidance": "Phù hợp với hoàng hôn và ban đêm có nguồn sáng mạnh trong khung hình: biển hiệu neon, cửa kính tiệm, bầu trời rực lúc mặt trời lặn. Muốn đèn tỏa sáng và để lại vệt thì chọn Acid Dusk 400."
+        }
+      },
+      "environment": [
+        "night",
+        "street"
+      ],
+      "recipe": "Base: Acid Dusk 400\nDynamic Range: 100\nHighlight: +1\nShadow: +2\nColor: +3\nColor Chrome: Strong\nColor Chrome Blue: Strong\nWB: Auto 5800K R+3 B-1\nClarity: -4\nSharpness: -3\nGrain: 50 / Large\nHalation: 0\nMotion Glow: 0\nVignette: 30\nCharacter: Acid Cross\nDrift: +2\nBleed: 6\nCompress: 4\nHSL Red: Hue 0 / Saturation +15 / Luminance 0\nHSL Orange: Hue -5 / Saturation +20 / Luminance +5\nHSL Yellow: Hue -35 / Saturation +10 / Luminance -8\nHSL Green: Hue 0 / Saturation -25 / Luminance -10\nHSL Blue: Hue +15 / Saturation +20 / Luminance -10\nHSL Purple: Hue 0 / Saturation +15 / Luminance 0"
+    },
     {
       "id": "fondergreen",
       "name": "Fonder Green 200",
