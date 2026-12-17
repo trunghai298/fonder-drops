@@ -142,46 +142,46 @@
     }
   ],
   "picks": {
-    "updated": "2026-12-06",
+    "updated": "2026-12-19",
     "items": [
       {
-        "id": "flamingo",
-        "added": "2026-12-06",
+        "id": "bluehour",
+        "added": "2026-12-19",
         "note": {
-          "en": "Pink sky, neon signs, the sun going down.",
-          "vi": "Trời hồng, đèn neon, lúc hoàng hôn."
+          "en": "Right after sunset, when the sky goes violet.",
+          "vi": "Ngay sau hoàng hôn, lúc trời ngả tím."
         }
       },
       {
-        "id": "linen",
-        "added": "2026-12-06",
+        "id": "daytrip",
+        "added": "2026-12-19",
         "note": {
-          "en": "Soft daylight, for faces.",
-          "vi": "Nắng dịu, hợp chụp chân dung."
+          "en": "Sunny days out: trees, rivers, the sea.",
+          "vi": "Ngày nắng đi chơi: cây, sông, biển."
         }
       },
       {
-        "id": "fogline",
-        "added": "2026-12-06",
+        "id": "acid-clear",
+        "added": "2026-12-19",
         "note": {
-          "en": "For grey, foggy days in the city.",
-          "vi": "Cho những ngày phố xám, sương mù."
+          "en": "Neon and night lights, without the glow.",
+          "vi": "Đèn neon, đèn đêm, không bị loang sáng."
         }
       },
       {
-        "id": "pocketstreet",
-        "added": "2026-12-06",
+        "id": "fondergold",
+        "added": "2026-12-19",
         "note": {
-          "en": "Crisp streets, a little cool.",
-          "vi": "Phố sắc nét, hơi lạnh."
+          "en": "Warm and soft, for cafés and lamp-lit rooms.",
+          "vi": "Ấm và mềm, hợp quán cà phê, phòng lên đèn."
         }
       },
       {
-        "id": "snapshot",
-        "added": "2026-12-06",
+        "id": "gardenparty",
+        "added": "2026-12-19",
         "note": {
-          "en": "A bright day, printed at the corner shop.",
-          "vi": "Một ngày nắng, in ở tiệm ảnh đầu ngõ."
+          "en": "Friends outdoors in soft light. Skin stays rosy.",
+          "vi": "Chụp bạn bè ngoài trời, nắng dịu, da lên hồng."
         }
       }
     ]
