@@ -143,11 +143,11 @@
     }
   ],
   "picks": {
-    "updated": "2026-12-19",
+    "updated": "2026-12-17",
     "items": [
       {
         "id": "bluehour",
-        "added": "2026-12-19",
+        "added": "2026-12-17",
         "note": {
           "en": "Right after sunset, when the sky goes violet.",
           "vi": "Ngay sau hoàng hôn, lúc trời ngả tím."
@@ -155,7 +155,7 @@
       },
       {
         "id": "daytrip",
-        "added": "2026-12-19",
+        "added": "2026-12-17",
         "note": {
           "en": "Sunny days out: trees, rivers, the sea.",
           "vi": "Ngày nắng đi chơi: cây, sông, biển."
@@ -163,7 +163,7 @@
       },
       {
         "id": "gardenparty",
-        "added": "2026-12-19",
+        "added": "2026-12-17",
         "note": {
           "en": "Friends outdoors in soft light. Skin stays rosy.",
           "vi": "Chụp bạn bè ngoài trời, nắng dịu, da lên hồng."
@@ -171,7 +171,7 @@
       },
       {
         "id": "acid-clear",
-        "added": "2026-12-19",
+        "added": "2026-12-17",
         "note": {
           "en": "Neon and night lights, without the glow.",
           "vi": "Đèn neon, đèn đêm, không bị loang sáng."
@@ -179,7 +179,7 @@
       },
       {
         "id": "fondergold",
-        "added": "2026-12-19",
+        "added": "2026-12-17",
         "note": {
           "en": "Warm and soft, for cafés and lamp-lit rooms.",
           "vi": "Ấm và mềm, hợp quán cà phê, phòng lên đèn."
