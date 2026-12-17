@@ -21,6 +21,7 @@
         "night",
         "street"
       ],
+      "sampleID": "acid-clear-01",
       "recipe": "Base: Acid Dusk 400\nDynamic Range: 100\nHighlight: +1\nShadow: +2\nColor: +3\nColor Chrome: Strong\nColor Chrome Blue: Strong\nWB: Auto 5800K R+3 B-1\nClarity: -4\nSharpness: -3\nGrain: 50 / Large\nHalation: 0\nMotion Glow: 0\nVignette: 30\nCharacter: Acid Cross\nDrift: +2\nBleed: 6\nCompress: 4\nHSL Red: Hue 0 / Saturation +15 / Luminance 0\nHSL Orange: Hue -5 / Saturation +20 / Luminance +5\nHSL Yellow: Hue -35 / Saturation +10 / Luminance -8\nHSL Green: Hue 0 / Saturation -25 / Luminance -10\nHSL Blue: Hue +15 / Saturation +20 / Luminance -10\nHSL Purple: Hue 0 / Saturation +15 / Luminance 0"
     },
     {
