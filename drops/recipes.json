@@ -15,6 +15,10 @@
         "vi": {
           "description": "Acid Dusk 400 bỏ đi quầng sáng và vệt sáng. Màu vẫn được đẩy y như vậy: bầu trời chuyển từ xanh sang tím và hồng, đèn ngả cam, vùng tối gần như đen hẳn và pha chút xanh lạnh, cùng lớp hạt phim có màu. Nhưng đèn mạnh và vùng sáng gắt vẫn sạch, không bị loang trắng.",
           "guidance": "Phù hợp với hoàng hôn và ban đêm có nguồn sáng mạnh trong khung hình: biển hiệu neon, cửa kính tiệm, bầu trời rực lúc mặt trời lặn. Muốn đèn tỏa sáng và để lại vệt thì chọn Acid Dusk 400."
+        },
+        "ja": {
+          "description": "にじみを抜いたAcid Dusk 400。夕暮れの大胆な色はそのままに、空は青から紫、そしてピンクへ。街灯はオレンジ色に、暗がりは冷たい青を残しながら黒に近づき、色のついた粒子も同じように浮かびます。ハレーションと光の尾はオフなので、強い光や明るいハイライトも白く飛ばず、くっきりと残ります。",
+          "guidance": "夕暮れから夜、ネオンサインやショーウィンドウ、明るい夕焼け空など、強い光が画面に入るときに。光をにじませて尾を引かせたいなら、Acid Dusk 400を選んでください。"
         }
       },
       "environment": [
@@ -37,6 +41,10 @@
         "vi": {
           "description": "Cream Neg chỉnh cho trong trẻo và hơi mát, như một tấm ảnh chụp thường ngày. Màu xanh lá tươi và sáng lên, màu vàng ngả sang vàng óng, vùng tối sâu nhất hơi ngả xanh mòng két, vùng trắng vẫn sạch, cùng lớp hạt mịn và bốn góc chỉ tối đi một chút.",
           "guidance": "Ánh sáng ban ngày có chút xanh lá hay vàng: con phố nhiều cây, công viên, khu chợ, một bức tường sơn màu, bạn bè đi chơi. Dưới ánh đèn vàng ảnh sẽ hơi lạnh, nên khi ở trong nhà hãy chọn Fonder Gold 200."
+        },
+        "ja": {
+          "description": "Cream Negを、くっきりと少しクールに仕上げた、普段のスナップのような写り。緑は明るくみずみずしく、黄色は金色寄りに。いちばん深い影にはほんのり青緑が差し、白はすっきりとしたまま。細かな粒子がのり、四隅はわずかに暗くなります。",
+          "guidance": "緑や黄色が入る昼間の景色に。並木道、公園、市場、ペンキで塗られた壁、友達と出かけた一日。暖かなランプの下ではクールに写るので、室内ではFonder Gold 200を。"
         }
       },
       "environment": [
@@ -60,6 +68,10 @@
         "vi": {
           "description": "Cream Neg chỉnh cho mềm và ấm. Vùng trắng ngả kem, màu xanh lá dịu lại và hơi ngả ô liu, màu đỏ ngả sang san hô, bốn góc tối hơn một chút, để căn phòng, bàn ăn hay khuôn mặt hoà vào một tông ấm dịu dưới lớp hạt mịn.",
           "guidance": "Ánh sáng ấm thường ngày: quán cà phê, căn phòng dưới ánh đèn, nắng cuối chiều, bạn bè quanh bàn. Trong bóng râm lạnh ngả xanh ảnh dễ bị đục, nên tìm chỗ có nắng hoặc ánh đèn."
+        },
+        "ja": {
+          "description": "Cream Negを、やわらかく暖かく仕上げました。白はクリーム色に、緑は落ち着いて少しオリーブ寄りに、赤はコーラルへ。四隅は少し強めに落ち、部屋もテーブルも人の顔も、細かな粒子の下でひとつのやさしい暖色にまとまります。",
+          "guidance": "カフェ、ランプの灯る部屋、午後遅くの日差し、テーブルを囲む友達など、暖かな日常の光に。青く冷たい日陰では濁って見えることがあるので、日なたやランプのそばで撮ってください。"
         }
       },
       "environment": [
@@ -82,6 +94,10 @@
         "vi": {
           "description": "Ánh đèn Giáng sinh đúng như cách phim nhựa lưu giữ: mỗi bóng đèn đều tỏa quầng vàng ấm và lóe tia sao nhỏ, trong khi màn đêm xung quanh giữ trọn sắc xanh mùa đông sâu thẳm. Sắc đỏ và xanh lá thông tách bạch rõ ràng chứ không bị bệt vào nhau, màu da vẫn giữ được nét ấm áp dưới ánh đèn, còn hạt grain thì mịn màng. Tuyết và tường trắng vẫn giữ nguyên sắc trắng tinh khôi, để sáng hôm sau nhìn lại vẫn đậm chất mùa đông.",
           "guidance": "Đèn dây trang trí, ánh nến, khung cửa kính tiệm phố và tuyết khi trời tối. Dưới nắng gắt, hiệu ứng quầng sáng sẽ lan rộng trên tuyết và tường trắng, nên hãy dành công thức này cho buổi tối nhé."
+        },
+        "ja": {
+          "description": "フィルムが覚えているクリスマスの明かり。電球はひとつひとつ金色ににじみ、小さな星を放ちます。そのまわりの夜は、深い冬の青のまま。赤ともみの木の緑はきちんと分かれて濁らず、ランプの下でも肌は暖かく、粒子は細かいまま。雪や白い壁は白く残るので、翌朝の景色もちゃんと冬らしく写ります。",
+          "guidance": "イルミネーションやキャンドル、ショーウィンドウ、夜の雪景色に。強い日差しの下では雪や白い壁ににじみが広がるので、夕方以降に使ってください。"
         }
       },
       "environment": [
