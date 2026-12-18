@@ -101,6 +101,16 @@
       "free": true,
       "description": "Water and sky come back as the hardest things in the frame: the sky deepening toward the top, cyans with an edge on them, whites left where they fell and the shadows given up without argument. Where Ha Noi Chrome reads this film flat at DR400, this reads it as a slide — DR200 with highlights +1 and shadows +2, saturation +2, both chrome controls strong so the saturated ends gain density instead of clipping, and the film's chroma ceiling opened from compress 6 to 4 so the boosted cyans have somewhere to go. Blue is held back two points at 5200 K instead of five. Clarity +2, sharpness +1, vignette 20.",
       "guidance": "Sun on water, and daylight hard enough to survive being made harder. It has nothing to give a white overcast sky — that is what Ha Noi Chrome is for.",
+      "localized": {
+        "vi": {
+          "description": "Mặt nước và bầu trời trở thành những thứ cứng cáp nhất trong khung hình: bầu trời đậm dần về phía trên, màu xanh lơ sắc cạnh, vùng trắng để nguyên như nó vốn có, còn vùng tối thì buông hẳn. Nếu Ha Noi Chrome đọc cuộn phim này một cách phẳng ở DR400, thì công thức này đọc nó như phim dương bản: DR200 với Vùng sáng +1 và Vùng tối +2, Saturation +2, cả Hiệu ứng Chrome màu và Hiệu ứng Chrome xanh dương đều ở mức mạnh để các vùng màu đậm dày lên thay vì bị cháy, và ngưỡng sắc độ của phim được mở từ Nén 6 xuống 4 để màu xanh lơ được đẩy lên có chỗ đi. Màu xanh dương chỉ được kìm lại 2 nấc ở 5200 K thay vì 5. Độ trong +2, Độ nét +1, Tối góc 20.",
+          "guidance": "Phù hợp với nắng trên mặt nước, và ánh sáng ban ngày đủ gắt để chịu được việc bị làm gắt thêm. Với bầu trời trắng đục thì công thức này không giúp được gì, lúc đó hãy dùng Ha Noi Chrome."
+        },
+        "ja": {
+          "description": "水と空が、画面のなかでいちばん硬いものとして写ります。空は上に向かって深まり、シアンにはエッジが立ち、白は落ちたところにそのまま残り、影はあっさりと手放されます。Ha Noi ChromeがこのフィルムをDR400でフラットに読むのに対し、こちらはスライドフィルムのように読みます。DR200でハイライト+1、シャドウ+2、彩度+2。カラークロームとカラークロームブルーはどちらも強にして、鮮やかな端が白飛びせずに密度を増すようにし、フィルムの彩度の上限は圧縮6から4へ広げて、持ち上げたシアンに行き場を作りました。5200 Kで青を抑えるのは5ポイントではなく2ポイントだけ。明瞭度+2、シャープネス+1、周辺減光20。",
+          "guidance": "水面に当たる日差しや、さらに硬くしても負けない強い日の光に。白く曇った空には何も足せません。そういう日はHa Noi Chromeで。"
+        }
+      },
       "environment": [
         "harsh-sun",
         "water",
@@ -118,6 +128,16 @@
       "free": true,
       "description": "The same chalk-pale palette taken two stops further: contrast where Pastel 100 has none, grain over the whole frame, and blacks that finally close under it. Highlights +2 and shadows +3 on DR100 against that recipe's -2 and -2, saturation +3 so the little colour this film leaves standing comes back up without changing which bands it drained, drift +2 to strengthen the pink it lays across the highlights, and the chroma ceiling opened from compress 6 to 4. The grain is the recipe's own, weak and large, and halation 30 puts a bloom on the bright end. White balance is untouched at 5700 K: the palette is the point.",
       "guidance": "Flat light you want to make something of. Not for a gentle portrait — this is a large grain and it lands on skin.",
+      "localized": {
+        "vi": {
+          "description": "Vẫn bảng màu nhạt như phấn ấy nhưng đẩy thêm hai stop: có độ tương phản ở chỗ Pastel 100 không có, hạt phim phủ khắp khung hình, và vùng đen cuối cùng cũng khép lại bên dưới lớp hạt. Vùng sáng +2 và Vùng tối +3 trên DR100, so với -2 và -2 của công thức gốc; Saturation +3 để chút màu ít ỏi mà cuộn phim này còn giữ lại được kéo lên, mà không đổi những dải màu nó đã rút đi; Lệch màu +2 để tăng sắc hồng phủ lên vùng sáng; và ngưỡng sắc độ được mở từ Nén 6 xuống 4. Hạt phim vẫn là hạt của công thức gốc, yếu và lớn, còn Quầng sáng 30 tạo một lớp loang sáng ở vùng sáng nhất. Cân bằng trắng giữ nguyên ở 5700 K: bảng màu chính là điểm nhấn.",
+          "guidance": "Phù hợp khi ánh sáng phẳng mà bạn muốn làm cho nó có điểm nhấn. Không hợp với chân dung nhẹ nhàng: hạt phim ở đây lớn và sẽ nằm cả trên da."
+        },
+        "ja": {
+          "description": "Pastel 100と同じチョークのような淡いパレットを、さらに2段押し進めました。Pastel 100にはないコントラスト、画面全体にのる粒子、そしてその下でようやく締まる黒。DR100でハイライト+2、シャドウ+3（元のレシピは-2と-2）。彩度+3で、このフィルムがわずかに残した色を、抜いた色域は変えずに持ち上げます。色ずれ+2でハイライトにかかるピンクを強め、彩度の上限は圧縮6から4へ広げました。粒子はレシピ本来の弱・大のまま、ハレーション30で明るい部分ににじみを加えます。ホワイトバランスは5700 Kのまま。このパレットこそが主役です。",
+          "guidance": "平板な光を、何かに変えたいときに。やさしいポートレートには向きません。大きな粒子が肌にものります。"
+        }
+      },
       "environment": [
         "portrait",
         "overcast"
@@ -135,6 +155,16 @@
       "free": true,
       "description": "Hard grey weather: a white sky with nothing in it, black road, corners closing in, and concrete, cloth and leaf all reduced to texture. Painted signs and skin are the only things left holding colour, skin being the one band this film protects. DR100 with highlights +2 and shadows +3 where Slate 100 sits open at DR400, saturation -4, and the film's chroma ceiling pulled from 0.221 down to 0.144 at compress 10 — which is what takes the rest of the frame to grey, the saturation control alone not being enough. Clarity +3 and sharpness +1 for the surfaces, vignette 35, halation 10.",
       "guidance": "Weather with no sun in it, and subjects that survive being reduced to shape. It wastes a scene that was carrying its colour.",
+      "localized": {
+        "vi": {
+          "description": "Thời tiết xám và gắt: bầu trời trắng trống trơn, mặt đường đen, bốn góc khép lại, còn bê tông, vải và lá cây đều chỉ còn là chất liệu bề mặt. Chỉ biển hiệu sơn màu và làn da là còn giữ được màu, vì da là dải màu duy nhất mà cuộn phim này bảo vệ. DR100 với Vùng sáng +2 và Vùng tối +3, trong khi Slate 100 để mở ở DR400; Saturation -4; và ngưỡng sắc độ của phim được hạ từ 0.221 xuống 0.144 với Nén 10, chính điều này mới đưa phần còn lại của khung hình về màu xám, vì chỉ riêng Saturation là không đủ. Độ trong +3 và Độ nét +1 cho bề mặt, Tối góc 35, Quầng sáng 10.",
+          "guidance": "Phù hợp với những ngày không có nắng, và những chủ thể vẫn đứng được khi chỉ còn hình khối. Với một khung cảnh đang đẹp nhờ màu sắc thì công thức này sẽ làm phí nó."
+        },
+        "ja": {
+          "description": "硬い灰色の天気。何もない白い空、黒い路面、迫ってくる四隅。コンクリートも布も葉も、すべて質感だけになります。色を保っているのは、塗装された看板と肌だけ。肌はこのフィルムが守るただひとつの色域です。Slate 100がDR400で開いているのに対し、こちらはDR100でハイライト+2、シャドウ+3、彩度-4。フィルムの彩度の上限を圧縮10で0.221から0.144まで下げています。画面の残りを灰色にしているのはこの設定で、彩度だけでは足りません。質感のために明瞭度+3とシャープネス+1、周辺減光35、ハレーション10。",
+          "guidance": "日の差さない天気と、形だけになっても成り立つ被写体に。色で見せている景色では、その良さを無駄にしてしまいます。"
+        }
+      },
       "environment": [
         "overcast",
         "street"
