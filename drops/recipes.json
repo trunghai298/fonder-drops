@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-17",
+  "published": "2026-12-22",
   "note": "Unknown keys like this one are ignored by every build; they cost a record nothing.",
   "recipes": [
     {
@@ -143,46 +143,46 @@
     }
   ],
   "picks": {
-    "updated": "2026-12-17",
+    "updated": "2026-12-22",
     "items": [
       {
-        "id": "bluehour",
-        "added": "2026-12-17",
+        "id": "xmas90s",
+        "added": "2026-12-22",
         "note": {
-          "en": "Right after sunset, when the sky goes violet.",
-          "vi": "Ngay sau hoàng hôn, lúc trời ngả tím."
+          "en": "The tree, the presents, everyone at home. Flash on.",
+          "vi": "Cây thông, hộp quà, cả nhà quây quần. Nhớ bật flash."
         }
       },
       {
-        "id": "daytrip",
-        "added": "2026-12-17",
+        "id": "hollypop",
+        "added": "2026-12-22",
         "note": {
-          "en": "Sunny days out: trees, rivers, the sea.",
-          "vi": "Ngày nắng đi chơi: cây, sông, biển."
+          "en": "Christmas stickers on every photo. You find out which after you shoot.",
+          "vi": "Tấm nào cũng có sticker Noel, chụp xong mới biết mẫu nào."
         }
       },
       {
-        "id": "gardenparty",
-        "added": "2026-12-17",
+        "id": "petalpop",
+        "added": "2026-12-22",
         "note": {
-          "en": "Friends outdoors in soft light. Skin stays rosy.",
-          "vi": "Chụp bạn bè ngoài trời, nắng dịu, da lên hồng."
+          "en": "For the parties after Christmas. Flash on, flowers all round.",
+          "vi": "Cho mấy buổi tiệc sau Noel. Bật flash, hoa quanh ảnh."
         }
       },
       {
-        "id": "acid-clear",
-        "added": "2026-12-17",
+        "id": "latesupper",
+        "added": "2026-12-22",
         "note": {
-          "en": "Neon and night lights, without the glow.",
-          "vi": "Đèn neon, đèn đêm, không bị loang sáng."
+          "en": "Long dinners under a warm lamp.",
+          "vi": "Bữa tối kéo dài dưới ánh đèn vàng."
         }
       },
       {
-        "id": "fondergold",
-        "added": "2026-12-17",
+        "id": "snowglass",
+        "added": "2026-12-22",
         "note": {
-          "en": "Warm and soft, for cafés and lamp-lit rooms.",
-          "vi": "Ấm và mềm, hợp quán cà phê, phòng lên đèn."
+          "en": "Snow, cloud, cold water. The whites stay clean.",
+          "vi": "Tuyết, mây, mặt nước lạnh. Màu trắng vẫn trong."
         }
       }
     ]
